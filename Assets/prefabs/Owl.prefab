@@ -103,7 +103,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8316852958121501912}
   m_Layer: 0
-  m_Name: joint8
+  m_Name: Right wing
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -390,7 +390,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3056854161363143611}
   m_Layer: 0
-  m_Name: joint2
+  m_Name: Right leg
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -878,7 +878,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3137605687474468642}
   m_Layer: 0
-  m_Name: joint4
+  m_Name: Left leg
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -909,9 +909,12 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3934772323292878180}
-  - component: {fileID: 3535791805244404361}
   - component: {fileID: 9198537028408337011}
   - component: {fileID: 419756992377761054}
+  - component: {fileID: 6615647432776783120}
+  - component: {fileID: 7500889770422951400}
+  - component: {fileID: 3698273582118233010}
+  - component: {fileID: 9157574917568480690}
   m_Layer: 0
   m_Name: Owl
   m_TagString: Untagged
@@ -941,34 +944,6 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: -177.821, z: 0}
---- !u!114 &3535791805244404361
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4454286772244402142}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 03ad995546195b34093c2e26f3300dd2, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  name: Gedviga
-  avile: 1
-  foodTag: BirdFood
-  timesEatenToday: 5
-  timesincelastEat: 0
-  seekRadius: 20
-  poopprefab: {fileID: 3652738404823488135, guid: 6226b74fda63324499b7dd9af89f8015, type: 3}
-  CanFly: 1
-  speed: 4
-  wonderCooldown: 20
-  chewingSound: {fileID: 7247442222022761192}
-  deathSound: {fileID: 0}
-  happySound: {fileID: 0}
-  moveSound: {fileID: 794203573675894014}
-  PoopSound: {fileID: 0}
-  icon: {fileID: 21300000, guid: 550efd9c8679a3341a6b7c14b62f6f46, type: 3}
 --- !u!54 &9198537028408337011
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -983,7 +958,7 @@ Rigidbody:
   m_UseGravity: 0
   m_IsKinematic: 0
   m_Interpolate: 0
-  m_Constraints: 0
+  m_Constraints: 80
   m_CollisionDetection: 0
 --- !u!135 &419756992377761054
 SphereCollider:
@@ -998,6 +973,81 @@ SphereCollider:
   serializedVersion: 2
   m_Radius: 0.02
   m_Center: {x: 0, y: 0.02, z: 0}
+--- !u!95 &6615647432776783120
+Animator:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4454286772244402142}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 9f7a2bc60a381f045b5b9633eccdf8f8, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &7500889770422951400
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4454286772244402142}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3b9f42eeeabfe7440877e33892d7db76, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &3698273582118233010
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4454286772244402142}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c48834720e6e336438da6b2750af7757, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  chewingSound: {fileID: 7247442222022761192}
+  deathSound: {fileID: 0}
+  happySound: {fileID: 0}
+  moveSound: {fileID: 794203573675894014}
+  PoopSound: {fileID: 0}
+  KickSound: {fileID: 0}
+--- !u!114 &9157574917568480690
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4454286772244402142}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8c25a614087f9b4c9088f4a356ad8cb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  name: Overwatch League
+  icon: {fileID: 21300000, guid: 550efd9c8679a3341a6b7c14b62f6f46, type: 3}
+  avile: 1
+  foodTag: BirdFood
+  timesEatenToday: 3
+  timesincelastEat: 0
+  seekRadius: 40
+  poopprefab: {fileID: 3652738404823488135, guid: 6226b74fda63324499b7dd9af89f8015, type: 3}
+  speed: 1
+  wonderCooldown: 2
+  isSlowed: 0
+  distance: 0
 --- !u!1 &4670592605311441521
 GameObject:
   m_ObjectHideFlags: 0
@@ -1719,7 +1769,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8024672819419336174}
   m_Layer: 0
-  m_Name: joint10
+  m_Name: Left wing
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1732,7 +1782,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6958240552717632913}
-  m_LocalRotation: {x: 0.22459997, y: -0.10329385, z: 0.9652774, w: 0.08440875}
+  m_LocalRotation: {x: 0.22425698, y: -0.103136115, z: 0.9653732, w: 0.084417135}
   m_LocalPosition: {x: -0.017911322, y: -0.011304904, z: 0.0034047847}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0

@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 7130719958930018238}
   - component: {fileID: 5652884195825652932}
   - component: {fileID: 1866596440381060399}
-  m_Layer: 0
+  m_Layer: 2
   m_Name: broom
   m_TagString: Broom
   m_Icon: {fileID: 0}
@@ -89,7 +89,7 @@ GameObject:
   - component: {fileID: 4511773779022119010}
   - component: {fileID: 6164919908703684342}
   - component: {fileID: 3405939079868594992}
-  m_Layer: 0
+  m_Layer: 2
   m_Name: Object_0
   m_TagString: Broom
   m_Icon: {fileID: 0}

@@ -9,10 +9,13 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8889197255775721305}
-  - component: {fileID: 8889197255775721306}
   - component: {fileID: 8889197255775721307}
   - component: {fileID: 8889197255775721308}
   - component: {fileID: 8889197255775721309}
+  - component: {fileID: 5691476127971594576}
+  - component: {fileID: 8477051202119355627}
+  - component: {fileID: 7024926037633976118}
+  - component: {fileID: 3536488352916519787}
   m_Layer: 0
   m_Name: Lizard
   m_TagString: Untagged
@@ -36,34 +39,6 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &8889197255775721306
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8889197255775721310}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 03ad995546195b34093c2e26f3300dd2, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  name: Ivan
-  avile: 1
-  foodTag: LizzardFood
-  timesEatenToday: 1
-  timesincelastEat: 0
-  seekRadius: 20
-  poopprefab: {fileID: 7987181406406982816, guid: 71571af8adf36c74184e66b72df0f760, type: 3}
-  CanFly: 0
-  speed: 1
-  wonderCooldown: 10
-  chewingSound: {fileID: 0}
-  deathSound: {fileID: 0}
-  happySound: {fileID: 0}
-  moveSound: {fileID: 0}
-  PoopSound: {fileID: 0}
-  icon: {fileID: 21300000, guid: 644d47dc08d7d404c9492f7cc24dc21b, type: 3}
 --- !u!54 &8889197255775721307
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -115,6 +90,81 @@ NavMeshAgent:
   m_BaseOffset: 0
   m_WalkableMask: 4294967295
   m_ObstacleAvoidanceType: 4
+--- !u!114 &5691476127971594576
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8889197255775721310}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aeacf87b40c16d47905ffb8512248ef, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  name: Ivan
+  icon: {fileID: 21300000, guid: 644d47dc08d7d404c9492f7cc24dc21b, type: 3}
+  avile: 1
+  foodTag: LizzardFood
+  timesEatenToday: 4
+  timesincelastEat: 0
+  seekRadius: 0
+  poopprefab: {fileID: 7987181406406982816, guid: 71571af8adf36c74184e66b72df0f760, type: 3}
+  speed: 1
+  wonderCooldown: 6
+  isSlowed: 0
+  distance: 0
+--- !u!114 &8477051202119355627
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8889197255775721310}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c48834720e6e336438da6b2750af7757, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  chewingSound: {fileID: 0}
+  deathSound: {fileID: 0}
+  happySound: {fileID: 0}
+  moveSound: {fileID: 0}
+  PoopSound: {fileID: 0}
+  KickSound: {fileID: 0}
+--- !u!95 &7024926037633976118
+Animator:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8889197255775721310}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: a6ea5cc4d9f303d40b45b620eadd0a37, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &3536488352916519787
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8889197255775721310}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3b9f42eeeabfe7440877e33892d7db76, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &8889197255912862324
 PrefabInstance:
   m_ObjectHideFlags: 0

@@ -40,18 +40,14 @@ public class PetShop : MonoBehaviour
     //    //btn.onClick.AddListener(() => this.Purchase(item));
     //    GameObject newSlot = Instantiate(offerPrefab, offerContainer);
 
-    //    // Знаходимо компоненти в префабі слота
+
     //    TMP_InputField nameInput = newSlot.GetComponentInChildren<TMP_InputField>();
     //    Button buyButton = newSlot.GetComponentInChildren<Button>();
     //    TextMeshProUGUI buttonText = buyButton.GetComponentInChildren<TextMeshProUGUI>();
 
-    //    // Налаштовуємо початкові значення
     //    if (nameInput) nameInput.text = itemData.defaultName;
-    //    if (buttonText) buttonText.text = "Buy " + itemData.petPrefab.name; // Наприклад "Buy Dog"
+    //    if (buttonText) buttonText.text = "Buy " + itemData.petPrefab.name; 
 
-    //    // --- ВАЖЛИВО: Додаємо слухач на кнопку ---
-    //    // Ми використовуємо лямбда-вираз `() =>`, щоб передати параметри у функцію Purchase.
-    //    // Ми передаємо: 1) Префаб тварини, 2) Текст, який зараз введений в InputField цього слота
     //    buyButton.onClick.AddListener(() => this.Purchase(itemData.petPrefab, nameInput.text));
     //}
     private void Update()

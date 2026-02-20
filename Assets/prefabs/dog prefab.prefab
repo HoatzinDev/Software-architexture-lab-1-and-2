@@ -137,10 +137,13 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4012738137467868335}
-  - component: {fileID: 4012738137467868334}
   - component: {fileID: 4012738137467868329}
   - component: {fileID: 4012738137467868332}
   - component: {fileID: 4012738137467868333}
+  - component: {fileID: 3953793403812180208}
+  - component: {fileID: 8632153697486923935}
+  - component: {fileID: 4811178227090899907}
+  - component: {fileID: 2019869565103713176}
   m_Layer: 0
   m_Name: dog prefab
   m_TagString: Untagged
@@ -167,34 +170,6 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &4012738137467868334
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4012738137467868331}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 03ad995546195b34093c2e26f3300dd2, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  name: Duke
-  avile: 1
-  foodTag: DogFood
-  timesEatenToday: 3
-  timesincelastEat: 0
-  seekRadius: 20
-  poopprefab: {fileID: 4503973254569235166, guid: 8ccb84113316ade4b90f90ce8de2ac91, type: 3}
-  CanFly: 0
-  speed: 3
-  wonderCooldown: 2
-  chewingSound: {fileID: 323055664673201957}
-  deathSound: {fileID: 2393091955918614500}
-  happySound: {fileID: 0}
-  moveSound: {fileID: 8479595519716655346}
-  PoopSound: {fileID: 6976991770771870528}
-  icon: {fileID: 21300000, guid: c0cee3da762f0274a8d23ec411e4db35, type: 3}
 --- !u!54 &4012738137467868329
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -209,7 +184,7 @@ Rigidbody:
   m_UseGravity: 1
   m_IsKinematic: 0
   m_Interpolate: 0
-  m_Constraints: 0
+  m_Constraints: 80
   m_CollisionDetection: 0
 --- !u!195 &4012738137467868332
 NavMeshAgent:
@@ -246,6 +221,81 @@ SphereCollider:
   serializedVersion: 2
   m_Radius: 1.53
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &3953793403812180208
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4012738137467868331}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aeacf87b40c16d47905ffb8512248ef, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  name: Duke
+  icon: {fileID: 21300000, guid: c0cee3da762f0274a8d23ec411e4db35, type: 3}
+  avile: 1
+  foodTag: DogFood
+  timesEatenToday: 4
+  timesincelastEat: 0
+  seekRadius: 20
+  poopprefab: {fileID: 4503973254569235166, guid: 8ccb84113316ade4b90f90ce8de2ac91, type: 3}
+  speed: 2
+  wonderCooldown: 2
+  isSlowed: 0
+  distance: 0
+--- !u!114 &8632153697486923935
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4012738137467868331}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3b9f42eeeabfe7440877e33892d7db76, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &4811178227090899907
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4012738137467868331}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c48834720e6e336438da6b2750af7757, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  chewingSound: {fileID: 6976991770771870528}
+  deathSound: {fileID: 2393091955918614500}
+  happySound: {fileID: 0}
+  moveSound: {fileID: 8479595519716655346}
+  PoopSound: {fileID: 0}
+  KickSound: {fileID: 2393091955918614500}
+--- !u!95 &2019869565103713176
+Animator:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4012738137467868331}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 07b1884450634ed42819015c01e07edf, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &6399784515053052564
 GameObject:
   m_ObjectHideFlags: 0
